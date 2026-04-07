@@ -1,0 +1,21 @@
+{
+    "Dashboard": "கட்டுப்பாட்டு அறை",
+    "Point of Sale": "விற்பனை புள்ளி",
+    "Products": "தயாரிப்புகள்",
+    "Categories": "வகைகள்",
+    "Suppliers": "சப்ளையர்கள்",
+    "Purchases (GRN)": "கொள்முதல் (GRN)",
+    "Invoice History": "விலைப்பட்டியல் வரலாறு",
+    "Refunds": "பணம் திரும்பப் பெறுதல்",
+    "Reports": "அறிக்கைகள்",
+    "Branches": "கிளைகள்",
+    "Users": "பயனர்கள்",
+    "Main": "முக்கிய",
+    "Inventory": "பட்டியல்",
+    "Sales": "விற்பனை",
+    "Analytics": "பகுப்பாய்வு",
+    "Administration": "நிர்வாகம்",
+    "Inventory & Sales": "இருப்பு மற்றும் விற்பனை",
+    "Open POS": "POS திற",
+    "All Branches": "அனைத்து கிளைகளும்"
+}
